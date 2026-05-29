@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-05-29
+
+### Landing — remove third-party endorsement
+
+- Removed reference to Cámara Blockchain de Chile from validation section
+
 ## 2026-04-23
 
 ### EVM execution (revm integration)

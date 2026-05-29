@@ -233,7 +233,6 @@ export default function Landing() {
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
             <div className="flex-1">
               <p className="text-sm text-neutral-700 leading-relaxed">
-                <span className="font-semibold">Auditado por la Camara Blockchain de Chile.</span>{' '}
                 Cuatro fases de evaluacion — motor, nivel transaccional, contratos inteligentes,
                 seguridad y encriptacion.
               </p>
